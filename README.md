@@ -1,127 +1,132 @@
+# CodeAlpha Tasks
 
-# LinkLite – URL Shortener
+A collection of full-stack web development projects completed as part of the **CodeAlpha Internship Program – November 2026**.
 
-LinkLite is a full-stack URL shortening application that converts long URLs into short, shareable links. It also allows users to manage shortened URLs and track link clicks through an analytics dashboard.
+## Projects
 
-## Features
+### 1. LinkLite – URL Shortener
 
-- Shorten long URLs into unique short links.
-- Redirect users to the original destination.
-- Track the number of clicks for each URL.
-- View all created URLs in a dashboard.
-- Copy shortened URLs easily.
+A full-stack URL shortening application that converts long URLs into short, shareable links and tracks link activity.
+
+**Features**
+- Create shortened URLs.
+- Redirect users to original URLs.
+- Track link clicks.
+- View URL analytics.
+- Copy shortened links.
 - Delete shortened URLs.
-- View analytics and link performance.
-- Responsive user interface.
 
-## Technology Stack
+**Tech Stack**
+- Frontend: React.js, Vite
+- Backend: Node.js, Express.js
+- Database: MongoDB Atlas
 
-### Frontend
-- React.js
-- Vite
-- React Router
-- Axios
-- Lucide React
-- CSS3
+### 2. EventEase – Event Registration System
 
-### Backend
-- Node.js
-- Express.js
-- MongoDB Atlas
-- Mongoose
-- Nanoid
+A full-stack event management application that allows users to explore events, register for them and manage their registrations.
 
-## Project Structure
+**Features**
+- Create, view, update and delete events.
+- Display event details, dates and venues.
+- Register participants for events.
+- Prevent duplicate active registrations.
+- Track event capacity and available seats.
+- Search registrations using email.
+- Cancel event registrations.
+- Admin dashboard to manage events and view registrations.
+
+**Tech Stack**
+- Frontend: React.js, Vite
+- Backend: Node.js, Express.js
+- Database: MongoDB Atlas
+- Libraries: Axios, React Router, Mongoose
+
+## Repository Structure
 
 ```text
-CodeAlpha_URL_Shortener/
-├── backend/
-│   ├── config/
-│   ├── controllers/
-│   ├── models/
-│   ├── routes/
-│   ├── utils/
-│   ├── .env.example
-│   └── server.js
+codealpha_tasks/
 │
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   └── services/
-│   └── package.json
+├── backend/                         # LinkLite backend
+├── frontend/                        # LinkLite frontend
+│
+├── Task_2_Event_Registration_System/
+│   ├── backend/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── middleware/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── server.js
+│   │   └── package.json
+│   │
+│   └── frontend/
+│       ├── src/
+│       │   ├── components/
+│       │   ├── pages/
+│       │   └── services/
+│       └── package.json
 │
 ├── .gitignore
 └── README.md
 ```
 
-## Installation and Setup
+## Getting Started
 
-### 1. Clone the repository
+### Requirements
+
+- Node.js and npm
+- MongoDB Atlas account or MongoDB connection
+- Git
+
+### Running EventEase
+
+**1. Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd CodeAlpha_URL_Shortener
+git clone https://github.com/Deepan-CV-prog/codealpha_tasks.git
+cd codealpha_tasks
 ```
 
-### 2. Backend setup
+**2. Configure the backend**
 
 ```bash
-cd backend
+cd Task_2_Event_Registration_System/backend
 npm install
 ```
 
-Create a `.env` file inside the backend folder using `.env.example` as a reference.
-
-Configure your environment variables:
+Create a `.env` file:
 
 ```env
-PORT=5000
-MONGO_URI=YOUR_MONGODB_CONNECTION_STRING
+PORT=5001
+MONGO_URI=your_mongodb_connection_string
 ```
 
-Start the backend using the start script configured in `backend/package.json`.
-
-### 3. Frontend setup
-
-Open another terminal:
+**3. Start the backend**
 
 ```bash
-cd frontend
+npm run dev
+```
+
+**4. Start the frontend in another terminal**
+
+```bash
+cd Task_2_Event_Registration_System/frontend
 npm install
 npm run dev
 ```
 
-### 4. Open the application
+Open the local URL displayed by Vite in your browser.
 
-Frontend: http://localhost:5173
+### Running LinkLite
 
-Backend: http://localhost:5000
+Navigate to the root-level `backend` and `frontend` folders, install their dependencies, configure the backend environment variables using the provided `.env.example`, and start each application using its configured npm scripts.
 
-## API Endpoints
+## Internship Information
 
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | /api/urls/shorten | Create a short URL |
-| GET | /api/urls | Get all URLs |
-| GET | /api/urls/:code | Get URL details by code |
-| DELETE | /api/urls/:code | Delete a URL |
-| GET | /:code | Redirect to original URL |
+**Program:** CodeAlpha Internship  
+**Batch:** November 2026  
+**Repository:** [codealpha_tasks](https://github.com/Deepan-CV-prog/codealpha_tasks)
 
-## Database
+---
 
-MongoDB Atlas is used to store shortened URLs, including:
-
-- Original URL
-- Short code
-- Click count
-- Creation timestamp
-
-## Author
-
-Developed as part of the CodeAlpha Internship Program.
-
-## License
-
-This project is developed for educational and internship purposes.
-```
+Developed as part of the CodeAlpha Full Stack Development Internship.
